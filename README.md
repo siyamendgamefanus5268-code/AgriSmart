@@ -1,4 +1,5 @@
 # AgriSmart
+<<<<<<< HEAD
 
 ### A Simple Mobile App to Support Farmers
 
@@ -386,3 +387,6 @@ git push origin feature
 ```
 
 Always **pull before you start working** so that you have the latest changes made by other team members.
+=======
+A Simple Mobile App to Support Farmers
+>>>>>>> 70cd11dceb94f342c0f5932fe44bc34fc73d6232
