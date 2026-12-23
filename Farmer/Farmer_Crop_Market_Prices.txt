@@ -1,0 +1,3 @@
+Farmer_Crop_Market_Prices
+Role: Farmer
+Status: Placeholder simulation file

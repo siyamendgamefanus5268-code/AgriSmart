@@ -1,0 +1,3 @@
+Farmer_Weather_Notices
+Role: Farmer
+Status: Placeholder simulation file
